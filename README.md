@@ -1,99 +1,53 @@
-# Devops-1
-
-🚀 DevOps Launchpad – Final Hands-on Challenge
-
-🎯 Objective
-Complete the complete Git workflow using Linux Terminal and GitHub.
-
------------------------------------------
-
-STEP 1: Create a Folder
-
-Using the terminal, create a folder named:
-
-DevOps-Challenge
-
-Move into the folder.
-
------------------------------------------
-
-STEP 2: Clone the Repository
-
-Clone the MuLearn GitHub repository.
-
-git clone <repository-url>
-
-Move into the cloned repository.
-
------------------------------------------
-
-STEP 3: Edit README.md
-
-Open the README.md file and answer the following questions in your own words.
-
 # DevOps Launchpad Assignment
 
-Name:
-Branch/Department:
+Name: Akshaya
 
-1. What is DevOps?
+Branch/Department: B.Tech Computer Science
 
-2. Why was DevOps introduced?
+## 1. What is DevOps?
 
-3. What is Version Control?
+DevOps is a set of practices that combines software development and IT operations to improve collaboration, automate workflows, and deliver software faster.
 
-4. What problems does Git solve?
+## 2. Why was DevOps introduced?
 
-5. Explain the difference between Git and GitHub.
+DevOps was introduced to improve communication between developers and operations teams, automate software delivery, and release software faster.
 
-6. What is a Repository?
+## 3. What is Version Control?
 
-7. What is a Commit?
+Version Control is a system that tracks changes to files over time, allowing developers to collaborate and restore previous versions.
 
-8. What is a Branch?
+## 4. What problems does Git solve?
 
-9. Mention any FIVE Linux commands you learned today and explain what they do.
+Git helps track changes, manage versions, support teamwork, and merge code from multiple developers.
 
-10. What was the most interesting thing you learned in today's session?
+## 5. Explain the difference between Git and GitHub.
 
-Bonus ⭐
-If Git didn't exist, how would software development be different?
+Git is a version control system, while GitHub is an online platform for hosting Git repositories and collaborating with others.
 
------------------------------------------
+## 6. What is a Repository?
 
-STEP 4: Check Git Status
+A repository is a storage location that contains project files and their version history.
 
-git status
+## 7. What is a Commit?
 
------------------------------------------
+A commit is a saved snapshot of changes in a Git repository.
 
-STEP 5: Stage the Changes
+## 8. What is a Branch?
 
-git add .
+A branch is a separate line of development used to work on features or fixes without affecting the main branch.
 
------------------------------------------
+## 9. Mention any FIVE Linux commands you learned today and explain what they do.
 
-STEP 6: Commit the Changes
+- `pwd` – Shows the current working directory.
+- `ls` – Lists files and folders.
+- `cd` – Changes the current directory.
+- `mkdir` – Creates a new directory.
+- `touch` – Creates a new empty file.
 
-git commit -m "Completed DevOps Launchpad Assignment"
+## 10. What was the most interesting thing you learned in today's session?
 
------------------------------------------
+The most interesting thing I learned was how Git tracks every change and makes collaboration easier.
 
-STEP 7: Push to GitHub
+## Bonus ⭐
 
-git push
-
------------------------------------------
-
-🎉 Challenge Complete!
-
-By completing this challenge, you have successfully:
-
-✅ Used Linux Terminal
-✅ Cloned a GitHub Repository
-✅ Edited a README.md file
-✅ Used Git to track changes
-✅ Committed your work
-✅ Pushed your code to GitHub
-
-Congratulations! 🚀 You have completed your first hands-on DevOps workflow.
+If Git didn't exist, software development would be much more difficult because developers would struggle to manage versions, collaborate efficiently, and recover previous versions of their work.
